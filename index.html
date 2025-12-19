@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Club Information</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="pattern-shapes"></div>
+
+    <div class="geometric-shapes">
+        <div class="shape circle"></div>
+        <div class="shape square"></div>
+        <div class="shape triangle"></div>
+        <div class="shape diamond"></div>
+    </div>
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="ccslogo.png" alt="School Logo">
+            <h2>CCS Club Portal</h2>
+        </div>
+    </div> 
+
+    <div class="container">
+        <h1>SCHOOL CLUB INFORMATION</h1>
+        
+        <label for="club-select">SELECT A CLUB:</label>
+        <select id="club-select">
+            <option value="">-- --</option>
+            <option value="chess">Chess Club</option>
+            <option value="theatro">Theatro Club</option>
+            <option value="robotics">Robotics Club</option>
+            <option value="debate">Debate Club</option>
+            <option value="art">Art Club</option>
+            <option value="homemakers">Homemakers Club</option>
+            <option value="glee">Glee Club</option>
+            <option value="dance">Dance Club</option>
+            <option value="science">Science Explorers Club</option>
+            <option value="mathematics">Mathematics Club</option>
+        </select>
+
+        <button id="show-info" py-click="show_club_info">Show Club Information</button>
+
+        <div class="poster-container">
+            <img id="club-poster" src="https://via.placeholder.com/600x250?text=Select+a+Club" alt="Club Poster">
+        </div>
+
+        <div id="club-info">Select a club to see its information.</div>
+    </div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>

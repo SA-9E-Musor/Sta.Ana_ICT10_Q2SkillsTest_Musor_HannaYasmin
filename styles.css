@@ -1,0 +1,294 @@
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('ccs.png') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+      
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(2px);
+            z-index: -1;
+            animation: backgroundMove 10s infinite alternate ease-in-out;
+        }
+
+        @keyframes backgroundMove {
+            from { background: rgba(255, 255, 255, 0.25); }
+            to { background: rgba(230, 235, 255, 0.35); }
+        }
+
+        .pattern-shapes {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: -2;
+        }
+
+        .pattern-shapes::before, .pattern-shapes::after {
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(167,181,254,0.6), rgba(37,37,113,0));
+            border-radius: 50%;
+            filter: blur(60px);
+            animation: float 12s infinite ease-in-out alternate;
+        }
+
+        .pattern-shapes::after {
+            top: 60%;
+            left: 70%;
+            animation-delay: 3s;
+        }
+
+        @keyframes float {
+            from { transform: translateY(0px) translateX(0px); }
+            to { transform: translateY(-30px) translateX(30px); }
+        }
+
+       
+        .navbar {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(90deg, #ffffff, #a7b5fe);
+            display: flex;
+            align-items: center;
+            padding: 12px 40px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            border-bottom: 2px solid #252571;
+            z-index: 10;
+        }
+
+        .navbar .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .navbar img {
+            height: 50px;
+            width: 50px;
+        }
+
+        .navbar h2 {
+            font-size: 1.3em;
+            color: #252571;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+ 
+        .container {
+            max-width: 700px;
+            margin: 100px auto;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(37, 37, 113, 0.25);
+            border: none;
+        }
+
+        h1 {
+            color: #252571; 
+            text-align: center;
+            font-size: 1.8em;
+            font-weight: 700;
+            border-bottom: 2px solid #1f3d5e;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+            text-shadow: 0 0 8px rgba(37, 37, 113, 0.3);
+        }
+
+
+        label {
+            display: block;
+            font-weight: 600;
+            color: #252571; 
+            margin-bottom: 5px;
+        }
+
+      
+        select {
+            padding: 12px;
+            border-radius: 8px;
+            border: 2px solid #8bb4e3;
+            background-color: #f7f9ff;
+            color: #252571;
+            font-size: 1em;
+            transition: all 0.3s;
+            width: 100%;
+        }
+
+        select:focus {
+            outline: none;
+            border-color: #252571;
+            box-shadow: 0 0 6px rgba(37, 37, 113, 0.3);
+        }
+
+        button {
+            background: linear-gradient(90deg, #252571, #030563);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 12px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, background 0.3s;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            transform: scale(1.03);
+            background: linear-gradient(90deg, #030563, #252571);
+        }
+
+        #club-info {
+            background: #f8faff;
+            border-left: 5px solid #252571;
+            padding: 20px;
+            border-radius: 8px;
+            color: #030563;
+            font-size: 1em;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            margin-top: 20px;
+            white-space: pre-wrap;
+        }
+
+        option {
+            padding: 5px;
+        }
+        
+        @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        }
+
+        button:hover {
+            transform: scale(1.03);
+            background: linear-gradient(90deg, #030563, #252571);
+            box-shadow: 0 0 15px rgba(37, 37, 113, 0.5);
+        }
+
+        .container {
+            animation: fadeIn 1s ease-out;
+        }
+        select {
+            transition: all 0.3s ease;
+        }
+
+        select:hover {
+            box-shadow: 0 0 8px rgba(37, 37, 113, 0.3);
+            transform: scale(1.01);
+        }
+
+        .geometric-shapes {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .shape {
+            position: absolute;
+            opacity: 0.18;
+            filter: blur(1px);
+            animation: moveAround 18s infinite ease-in-out alternate;
+        }
+
+        .shape.circle { 
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: #252571;
+            top: 15%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .shape.square {
+            width: 50px;
+            height: 50px;
+            background: #8bb4e3;
+            top: 70%;
+            left: 75%;
+            animation-delay: 3s;
+        }
+
+        .shape.triangle {
+            width: 0;
+            height: 0;
+            border-left: 30px solid transparent;
+            border-right: 30px solid transparent;
+            border-bottom: 50px solid #1f3d5e;
+            top: 60%;
+            left: 25%;
+            animation-delay: 6s;
+        }
+
+
+        .shape.diamond {
+            width: 45px;
+            height: 45px;
+            background: #a7b5fe;
+            transform: rotate(45deg);
+            top: 35%;
+            left: 80%;
+            animation-delay: 9s;
+        }
+
+
+        @keyframes moveAround {
+            0% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+            25% {
+                transform: translate(40px, -30px) rotate(90deg);
+            }
+            50% {
+                transform: translate(-20px, 50px) rotate(180deg);
+            }
+            75% {
+                transform: translate(30px, 40px) rotate(270deg);
+            }
+            100% {
+                transform: translate(-30px, -40px) rotate(360deg);
+            }
+        }
+
+
+.poster-container {
+    display: flex;
+    justify-content: center; 
+    align-items: center;      
+    width: 100%;
+}
+
+#club-poster {
+    display: none;
+    width: 50%; 
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
